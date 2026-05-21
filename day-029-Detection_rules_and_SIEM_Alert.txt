@@ -1,0 +1,72 @@
+Dia 29 — Regras de Detecção e Alertas em SIEM
+
+Hoje aprofundei meus estudos sobre funcionamento de regras de detecção em SIEM e como eventos podem gerar alertas automáticos em ambientes monitorados.
+
+Regras de Detecção
+
+Aprendi que SIEMs utilizam regras para identificar padrões suspeitos e alertar equipes de segurança.
+
+Exemplos estudados:
+
+10 tentativas falhas de login em menos de 5 segundos
+Transferência de arquivos acima de 25MB
+Conexão de dispositivos USB
+Execução de comandos suspeitos
+Limpeza de logs do sistema
+
+Esses eventos podem indicar:
+
+Ataques de força bruta
+Exfiltração de dados
+Uso indevido de dispositivos
+Tentativa de ocultar rastros
+Possível comprometimento do sistema
+
+Insight: O contexto dos eventos é tão importante quanto o evento em si.
+
+Eventos Windows
+
+Também estudei alguns eventos importantes em ambientes Windows.
+
+Event ID 4688 — Process Creation
+
+Relacionado à criação de novos processos.
+
+Exemplo:
+
+whoami
+
+Esse tipo de evento pode ajudar a identificar:
+
+Execução de comandos administrativos
+Ferramentas suspeitas
+Atividades pós-comprometimento
+Event ID 104 — Event Log Cleared
+
+Relacionado à limpeza de logs:
+
+WinEventLog: Security
+Event ID: 104
+Event Log Cleared
+
+Esse comportamento pode indicar tentativa de ocultação de atividades maliciosas.
+
+Alertas e Monitoramento
+
+Compreendi que SIEMs correlacionam eventos para reduzir falsos positivos e priorizar ameaças reais.
+
+Também aprendi que regras podem ser configuradas para:
+
+Gerar alertas automáticos
+Notificar equipes SOC
+Registrar atividades críticas
+Auxiliar respostas a incidentes
+Aplicação Prática
+
+Durante os estudos, compreendi como logs e regras trabalham juntos para fornecer visibilidade sobre o ambiente e permitir resposta rápida a possíveis incidentes.
+
+Conclusão do Dia
+
+Hoje consolidei meu entendimento sobre monitoramento de segurança e funcionamento de alertas em ambientes SIEM.
+
+Também compreendi como a correlação de eventos ajuda na identificação de atividades suspeitas e possíveis ataques.

@@ -1,0 +1,62 @@
+Dia 30 — Introdução Prática ao SIEM
+
+Hoje finalizei minha primeira sala introdutória de SIEM no TryHackMe, aprofundando conceitos relacionados a monitoramento de segurança, investigação de alertas e análise de eventos.
+
+Durante o laboratório, compreendi melhor como plataformas SIEM são utilizadas por equipes SOC para centralizar logs, correlacionar eventos e identificar atividades suspeitas em ambientes corporativos.
+
+Conceitos Estudados
+
+Durante a atividade, revisei conceitos importantes:
+
+Centralização de logs
+Correlação de eventos
+Investigação de alertas
+Monitoramento de endpoints
+Classificação de eventos
+Detecção de atividades suspeitas
+
+Também compreendi como regras de detecção ajudam a transformar eventos isolados em alertas relevantes para investigação.
+
+Investigação do Alerta
+
+Após iniciar uma atividade suspeita no laboratório, o SIEM gerou um alerta relacionado a um processo considerado malicioso.
+
+O processo identificado foi:
+
+cudominer.exe
+
+Compreendi que o nome do processo sugere atividade relacionada a cryptomining, comportamento frequentemente associado a abuso de recursos e possíveis comprometimentos.
+
+Informações Identificadas
+
+Durante a investigação, localizei os seguintes dados:
+
+Item Investigado	Resultado
+Processo suspeito	cudominer.exe
+Usuário	chris
+Hostname	HR_02
+Termo da regra	miner
+Classificação	True Positive
+Análise do Evento
+
+A atividade foi classificada como:
+
+True Positive
+
+Isso significa que o alerta representava uma atividade realmente suspeita e não um falso positivo.
+
+Também compreendi que eventos relacionados a mineração podem indicar:
+
+Malware
+Execução não autorizada
+Uso indevido de recursos
+Possível comprometimento do endpoint
+Aprendizados
+SIEMs ajudam a identificar comportamentos suspeitos rapidamente
+Eventos precisam ser correlacionados para gerar contexto
+Alertas devem ser analisados antes de qualquer ação
+Processos suspeitos podem indicar comprometimento real
+A análise de endpoints é fundamental em investigações SOC
+Insight
+
+Percebi que a análise de eventos vai muito além de visualizar logs, sendo necessário compreender contexto, comportamento e possíveis impactos da atividade detectada.

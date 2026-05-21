@@ -1,0 +1,195 @@
+Dia 32 — Criptografia, Hashes e Proteção de Dados
+
+Hoje continuei meus estudos no curso HarvardX CS50 Introduction to Cybersecurity, aprofundando conceitos fundamentais relacionados à criptografia, proteção de senhas, autenticação e segurança de dados.
+
+Durante a aula, compreendi melhor como informações sensíveis são protegidas em sistemas modernos e como diferentes métodos criptográficos são utilizados para garantir confidencialidade, integridade e autenticação.
+
+Hashes e Proteção de Senhas
+
+Estudei como sistemas modernos armazenam senhas utilizando funções hash ao invés de salvar credenciais em texto puro.
+
+Compreendi que hashes transformam informações em valores únicos e irreversíveis, dificultando a recuperação da senha original mesmo em caso de vazamento de dados.
+
+Também aprofundei conceitos sobre:
+
+One-way hash functions
+
+Cryptographic hash functions
+
+Integridade de dados
+
+Resistência a alterações
+
+Insight: Sistemas seguros não armazenam senhas reais dos usuários.
+
+Salting
+
+Aprendi sobre salting, técnica utilizada para fortalecer hashes de senhas através da adição de valores aleatórios antes da geração do hash.
+
+Compreendi que isso ajuda a dificultar:
+
+Rainbow tables
+
+Ataques utilizando hashes pré-calculados
+
+Comparação direta entre senhas iguais
+
+Também percebi que o salting reduz significativamente ataques automatizados contra bancos de dados vazados.
+
+Plaintext, Ciphertext e Encoding
+
+Estudei conceitos fundamentais relacionados à transformação de dados:
+
+Plaintext: informação legível original
+
+Ciphertext (codetext): informação criptografada
+
+Encoding: transformação de dados para compatibilidade e transmissão
+
+Também compreendi que encoding não é criptografia, pois não possui objetivo de proteção contra acesso não autorizado.
+
+Ciphers, Encipher e Encrypt
+
+Aprofundei conceitos relacionados ao processo de criptografia:
+
+Ciphers
+
+Encipher
+
+Encrypt
+
+Decrypt
+
+Decipher
+
+Compreendi que algoritmos criptográficos utilizam chaves e operações matemáticas para transformar dados legíveis em informações protegidas.
+
+Secret-Key Cryptography
+
+Estudei criptografia de chave secreta (secret-key cryptography), também conhecida como criptografia simétrica.
+
+Nesse modelo:
+
+A mesma chave é utilizada para criptografar e descriptografar
+
+O compartilhamento seguro da chave é essencial
+
+Também compreendi conceitos relacionados a:
+
+Symmetric-key encryption
+
+Secret-key encryption
+
+Insight: A proteção da chave é tão importante quanto a proteção da informação.
+
+Public-Key Cryptography
+
+Também aprofundei estudos sobre criptografia assimétrica.
+
+Nesse modelo:
+
+Existe uma chave pública
+
+Existe uma chave privada
+
+A chave pública pode ser compartilhada, enquanto a privada permanece protegida.
+
+Conceitos estudados:
+
+Public-key cryptography
+
+Private-key cryptography
+
+Decrypting
+
+Autenticação
+
+Troca segura de informações
+
+RSA e Diffie-Hellman
+
+Estudei dois mecanismos importantes da criptografia moderna:
+
+RSA
+
+Diffie-Hellman
+
+Compreendi que:
+
+RSA é amplamente utilizado para criptografia e assinaturas digitais
+
+Diffie-Hellman permite troca segura de chaves em canais inseguros
+
+Digital Signatures
+
+Aprendi como assinaturas digitais ajudam a garantir:
+
+Autenticidade
+
+Integridade
+
+Não repúdio
+
+Também compreendi sua importância em certificados digitais e comunicações seguras.
+
+WebAuthn
+
+Estudei o conceito de WebAuthn, tecnologia moderna de autenticação baseada em chaves criptográficas.
+
+Compreendi que esse modelo reduz dependência de senhas tradicionais e aumenta significativamente a segurança da autenticação.
+
+Encryption in Transit e End-to-End Encryption
+
+Aprofundei conceitos relacionados à proteção de dados durante transmissão.
+
+Conceitos estudados:
+
+Encryption in Transit
+
+End-to-End Encryption
+
+Compreendi que a criptografia ponta a ponta protege informações durante toda a comunicação, impedindo que terceiros acessem os dados.
+
+Encryption at Rest e Full-Disk Encryption
+
+Também estudei proteção de dados armazenados.
+
+Conceitos abordados:
+
+Encryption at Rest
+
+Full-Disk Encryption
+
+Secure Deletion
+
+Percebi como criptografia em disco ajuda a proteger dados mesmo em casos de perda física do dispositivo.
+
+Computação Quântica
+
+Por fim, compreendi conceitos introdutórios relacionados à computação quântica.
+
+Aprendi que, diferentemente da computação tradicional, um bit quântico pode representar 0 e 1 simultaneamente, permitindo capacidades computacionais extremamente avançadas.
+
+Também compreendi que avanços em computação quântica podem impactar diretamente métodos criptográficos utilizados atualmente.
+
+Principais Aprendizados
+
+Hashes protegem credenciais sem armazenar senhas reais
+
+Salting fortalece significativamente a segurança
+
+Criptografia simétrica e assimétrica possuem objetivos complementares
+
+Assinaturas digitais garantem autenticidade
+
+Criptografia protege dados em trânsito e em repouso
+
+Tecnologias modernas buscam reduzir dependência de senhas tradicionais
+
+Computação quântica pode transformar o cenário da criptografia no futuro
+
+Conclusão do Dia
+
+Com este estudo, consolidei minha compreensão sobre fundamentos criptográficos utilizados em sistemas modernos e sua importância na proteção de dados e autenticação.
+
+Também compreendi como diferentes técnicas criptográficas trabalham em conjunto para garantir segurança em comunicações, armazenamento e autenticação digital.

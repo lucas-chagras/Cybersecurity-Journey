@@ -1,0 +1,56 @@
+Dia 28 — Introdução a SIEM e Coleta de Logs
+
+Hoje iniciei meus estudos sobre SIEM (Security Information and Event Management) através da sala introdutória no TryHackMe.
+
+Durante o estudo, compreendi como plataformas SIEM são utilizadas para centralizar logs, monitorar eventos e auxiliar equipes de segurança na detecção de atividades suspeitas.
+
+O que é um SIEM
+
+Aprendi que um SIEM é responsável por:
+
+Coletar logs de diferentes dispositivos e sistemas
+Centralizar eventos de segurança
+Correlacionar atividades suspeitas
+Gerar alertas automáticos
+Auxiliar investigações de incidentes
+
+Também compreendi que SIEMs permitem monitoramento contínuo da infraestrutura, ajudando equipes SOC a identificar ameaças rapidamente.
+
+Insight: Eventos isolados podem parecer normais, mas quando correlacionados podem indicar comprometimento.
+
+Fontes de Logs Estudadas
+
+Analisei algumas fontes importantes de logs em ambientes Linux:
+
+/var/log/httpd
+Contém registros de requisições HTTP e erros de aplicações web.
+/var/log/cron
+Armazena eventos relacionados a tarefas automatizadas.
+/var/log/auth.log e /var/log/secure
+Registros relacionados à autenticação, login e sudo.
+/var/log/kern
+Eventos relacionados ao kernel do sistema operacional.
+
+Compreendi que esses arquivos ajudam na identificação de falhas, acessos suspeitos e possíveis tentativas de ataque.
+
+Monitoramento de Eventos
+
+Também compreendi como endpoints e servidores enviam logs continuamente para plataformas SIEM através de agentes instalados nos dispositivos.
+
+Esses agentes permitem:
+
+Coleta centralizada de logs
+Monitoramento em tempo real
+Geração de alertas
+Investigação de incidentes
+Conclusão do Dia
+
+Com este estudo, compreendi melhor a importância do SIEM no monitoramento de ambientes corporativos e como logs podem fornecer visibilidade sobre atividades suspeitas.
+
+Também percebi que análise de eventos é uma das bases do trabalho em SOC e Blue Team.
+
+Próximos Passos
+Estudar criação de regras de detecção
+Analisar eventos Windows e Linux
+Explorar alertas automatizados
+Realizar laboratórios práticos de SIEM

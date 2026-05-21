@@ -1,0 +1,67 @@
+Dia 31 — Análise de Alertas e Fluxo de Investigação em SIEM
+
+Hoje continuei meus estudos em SIEM focando no processo de investigação de alertas e entendimento do fluxo básico utilizado por analistas SOC.
+
+A atividade reforçou conceitos relacionados à identificação de ameaças, análise de processos suspeitos e classificação de eventos de segurança.
+
+Processo de Investigação
+
+Durante o laboratório, analisei informações relacionadas a um alerta de segurança gerado automaticamente pelo SIEM.
+
+A investigação envolveu:
+
+Identificação do processo suspeito
+Verificação do usuário responsável
+Identificação do host afetado
+Análise da regra que gerou o alerta
+Classificação da atividade
+
+Esse fluxo permitiu compreender melhor como ocorre uma investigação inicial em ambientes monitorados.
+
+Processo Suspeito
+
+O SIEM identificou o processo:
+
+cudominer.exe
+
+Esse processo foi associado a atividades de mineração de criptomoedas, frequentemente monitoradas em ambientes corporativos devido ao impacto operacional e possíveis riscos de comprometimento.
+
+Usuário e Host
+
+Os dados analisados durante a investigação foram:
+
+Usuário: chris
+Host: HR_02
+
+Compreendi que a identificação do usuário e do endpoint é essencial para rastrear atividades suspeitas e iniciar procedimentos de contenção.
+
+Regra de Detecção
+
+A regra responsável pelo alerta continha o termo:
+
+miner
+
+Aprendi que regras SIEM podem ser criadas para detectar:
+
+Processos suspeitos
+Execução de ferramentas conhecidas
+Padrões de comportamento
+Tentativas de persistência
+Atividades incomuns em endpoints
+Classificação do Evento
+
+O evento foi identificado como:
+
+True Positive
+
+Isso demonstrou que a atividade detectada realmente representava comportamento suspeito, exigindo investigação e possível resposta em um ambiente real.
+
+Principais Aprendizados
+SIEMs utilizam regras para gerar alertas automaticamente
+A correlação de eventos reduz falsos positivos
+Processos suspeitos devem ser analisados com contexto
+A classificação correta do alerta é essencial
+Monitoramento contínuo aumenta visibilidade do ambiente
+Insight
+
+Percebi que o trabalho em SOC depende fortemente da capacidade de interpretar eventos e entender o comportamento do sistema além dos alertas gerados automaticamente.
